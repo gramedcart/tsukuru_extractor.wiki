@@ -1,6 +1,6 @@
 MVExtractor++ 에서는 [eztrans-server](https://github.com/nanikit/eztrans-server)을 기반으로 eztrans 번역을 합니다.
 
-만약 eztrans 번역이 되지 않을 시 다음과 같은 방법을 시도해 보세요.
+만약 eztrans 번역이 되지 않을 시 다음과 같은 방법을 시도해 보세요:
 
 1. dotnet 설치 확인
  - eztrans-server는 [32비트용 .NET 6](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.1-windows-x86-installer)을 사용합니다.
